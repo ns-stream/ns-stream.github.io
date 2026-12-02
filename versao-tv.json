@@ -1,1 +1,6 @@
-{"versionCode":5,"versionName":"1.2.1","url":"https://ns-stream.github.io/tv.apk","novidades":"Player de filmes e séries com o visual de antes, barra de tempo para pular e cartão de próximo episódio."}
+{
+  "versionCode": 6,
+  "versionName": "1.2.2",
+  "url": "https://ns-stream.github.io/tv.apk",
+  "novidades": "Tela de sinopse para filmes e séries, com elenco, nota e continuar assistindo. Categorias de streaming em ordem melhor."
+}
